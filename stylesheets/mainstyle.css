@@ -1,0 +1,182 @@
+/*
+	Please choose an appropriate font collection and two (2) color schemes to apply to the site.
+	My font collection is: font-family: "Londrina Solid","Impact",sans-serif;
+	Add a background color (not white) and change the text color to coordinate.
+	Apply two (2) coordinating fonts.
+	Position the header section all the way to the top of the page with no margins.
+	Position the nav section under the header section. Make the bullet signs disappear (NOTE:&nbsp;Leave them in the html code.), have words display as a bar, have something happen to the words as the user hovers over them, and have the link for the page the user is on look different in some way.
+	Add a new section that will float left or right under the nav.
+	Have the main section on the other side next to the new section.
+*/
+ {
+  box-sizing: border-box;
+}
+
+@font-face {
+	font-family: "Impact";
+	src: url(../assets/impact.ttf);
+}
+
+main{
+	
+	background-color:#e6faff;
+}
+
+h1, h2, h3 {
+	font-family: "Londrina Solid","Impact",sans-serif;
+}
+
+p, table {
+	font-family: Arial,Verdana, sans-serif;
+}
+
+header{
+	margin-top: 0;
+	width: 100%;
+}
+
+.logo {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+h1 {
+	color: #f9690a;
+	text-align: center;
+	font-size: 50px;
+}
+
+h2, h3 {
+	color: #00acd7;
+}
+h2{
+		font-size: 35px;
+}
+
+h3{
+		font-size: 25px;
+}
+
+/*js popup */
+
+.popup {
+	text-align: center;
+}
+/*nav bar */
+
+nav {
+	clear:both;
+}
+
+ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	background-color: #00acd7;
+	width: 100%;
+}
+
+li{
+	float: left;
+}
+
+li a{
+	display: inline-block;
+	color: white;
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+}
+
+li a:hover:not(.active) {
+	background-color: #f9690a;
+}
+
+.active {
+	background-color: navy;
+}
+
+.homemain{
+	
+	float: left;
+	padding: 10px;
+	clear: both;
+}
+
+aside{
+	
+	float: right;
+	border: 1px solid indigo;
+	padding: 10px;
+	
+}
+.sideimage{
+	width: 75%;
+	height: auto;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+.maindiv{
+	float: right;
+}
+.mainimage{
+	position: relative;
+	width: 25%;
+	height: auto;
+	float: left;
+	padding: 10px;
+	vertical-align: middle;
+}
+.signup{
+	text-align: center;
+	background-color: #ffe4b3;
+}
+fieldset{
+	background-color: #80e5ff;
+}
+button[type=submit] {
+    width: 48%;
+    background-color: #436CB9;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+	box-shadow: 10px 10px 5px grey;
+}
+
+input[type=reset] {
+    width: 48%;
+    background-color: #436CB9;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+	box-shadow: 10px 10px 5px grey;
+}
+
+button[type=submit]:hover {
+    background-color: #ffe4b3;
+		color: black;
+}
+
+input[type=reset]:hover {
+    background-color: #ffe4b3;
+			color: black;
+}
+footer{
+	clear: both;
+	background-color: #f9690a;
+	color: white;
+	padding: 10px 0;
+
+}
+
+
+
