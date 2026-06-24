@@ -1,0 +1,171 @@
+<!DOCTYPE html> 
+
+<html  lang="en"> 
+
+<!--Assignment 6 
+       Ester sims 
+       XX/XX/2023--> 
+			 
+<!--
+		
+ -->
+
+<head> 
+  <meta charset="UTF-8"> 
+  <title>Great Cycle Challange Broward College Riders</title> 
+  <meta name="description" content="My cycling club signup page"> 
+  <meta name="author" content="Sims"> 
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Londrina+Solid">
+	<link rel="stylesheet" type="text/css" href="stylesheets/mainstyle.css">	
+	<!--<link rel="stylesheet" type="text/css" href="stylesheets/mobile.css">	-->
+	
+	
+</head> 
+
+<body> 
+<!--In header section -->
+
+<header> <!-- Page Header -->
+		<h1  class="mytitle box">Great Cycle Challange Broward College Riders</h1> 
+		<hr>
+		<img class="logo box" src="assets/gcc-logo.png" alt="Great Cycle Challange Logo" width="191" height="196">
+	</header> 
+	
+
+	<nav class="box"> <!--nav menu--> 
+		<ul>
+			<li><a href="mainpage.html">Home</a></li>
+			<li><a href="calendarpage.html">Calendar</a></li>
+			<li><a class="active" href="#signup.html">Sign-Up</a></li>
+		</ul>
+	</nav> 
+	
+	<main>
+	<!-- 
+	In a main section add:
+				Some text using some sort of text defining tags like strong, em, blockquote, a list, etc.
+				Br and/or p tags
+			Create a form for a user to fill out to join the club. Include:
+				The form tag with a method and an action
+				Input tags for text
+				Radio buttons
+				Checkboxes
+				A drop down list
+				A text area (with placeholder)
+				A password field
+				At least one additional type of input (Refer to lesson 8)
+				A submit and reset button
+				At least 1 fieldset and legend
+	-->
+		<h1> Sign Up Form</h1>
+		<p class="signup">Join our team by filling out the <strong>Sign Up</Strong> form.
+			<br>
+			Help us fight childhood cancer
+		</p>
+		<form  id="users" autocomplete="on" action="#" method="post" target="_blank" oninput="x.value=parseInt(miles.value)">
+			<fieldset>
+			<!--setting required input fields-->
+* Information required <br /><br/>
+			<fieldset name="personal_info">
+					<legend>Personal Information:</legend>
+					<p>
+							<label for="titles">Title: </label>
+							<input list="titles" name="titles" id="titles" />
+							<datalist id="titles">
+									<option value="Mr."> </option>
+									
+									<option value="Ms."> </option>
+									<option value="Mrs."> </option>
+							</datalist>
+					</p>
+					<p>
+							<label for="fname">First name*: </label>
+							<input autofocus type="text" name="fname" id="fname" required/>
+					</p>
+					<p>
+							<label for="lname">Last name*: </label>
+							<input type="text" name="lname" id="lname" required/>
+					</p>
+					<p>
+						<label for="email">Student Email*:</label>
+						<input type="email" id="email" name="email" pattern="^.+@mail.broward.edu" required placeholder="user@mail.broward.com"><br><br>
+						<label for="pwd">Password*:</label>
+						<input type="password" id="pwd" name="pwd" minlength="8" placeholder="Min length 8 characters" required><br><br>
+					</p>
+					<p>
+					Gender*: 
+						<input type="radio" name="gender" id="male" value="Male" required/>
+						<label for="male"> Male </label>&nbsp;&nbsp;&nbsp;
+						<input type="radio" name="gender" id="female" value="Female"/>
+						<label for="female"> Female </label>&nbsp;&nbsp;&nbsp;
+						<input type="radio" name="gender" id="na" value="na"/>
+						<label for="na"> Prefer not to answer </label>
+					</p>
+					<p>
+							<label for="dob">Date of Birth*: </label>
+							<input type="date" name="dob" id="dob" required/>
+					</p>
+					<p>
+							<label for="age">Age of Rider*: </label>
+							<input type="number" name="age" min="1" max="100" id="age" required/>
+					</p>
+					
+			</fieldset>
+			<fieldset name="other-information">
+					<legend>Other Information:</legend>
+					<p>
+							<label for="miles">How many miles do you pladge*?: 0 </label>
+							<input type="range" name="miles" min="0" max="1000" value="100" id="miles" required/> 1000  =
+							<output name="x" for="miles"></output>
+					</p>
+					<p>
+							<label for="dollars">What is your fundraiser goal*? (between $1 and $10,000): $ </label>
+							<input type="number" id="dollars" name="dollars" min="1" max="10000" required>
+					</p>
+					<p>
+					<label for="skill">What is your riding skill level*?</label>
+					<select id="skill" name="skill" required>
+						<option value="">Select your skill</option>
+						<option value="casual">Casual</option>
+						<option value="recreational">Recreational</option>
+						<option value="avid">Avid</option>
+						<option value="warrior">Weekend Warrior</option>
+						<option value="recer">Racer </option>
+					</select>
+					</p>
+					<p>
+						How did you hear about us?<br />
+						<input type="checkbox" name="reason" id="reason1" value="email" />
+						<label for="reason1"> Email</label><br />
+						<input type="checkbox" name="reason" id="reason2" value="social" checked />
+						<label for="reason2">Social Media</label><br>
+						<input type="checkbox" name="reason" id="reason3" value="friend" />
+						<label for="reason3"> Friend</label><br />
+						<input type="checkbox" name="reason" id="reason4" value="website" />
+						<label for="reason4"> Website</label><br />
+						<input type="checkbox" name="reason" id="reason5" value="other" />
+						<label for="reason5"> Other</label> <br />
+					</p>
+					<p>
+							<label for="comments">Comments: </label>
+					</p>
+					<p>
+							<textarea name="comments" placeholder="Enter your comments here" rows="5" cols="50" maxlength="400" id="comments"></textarea>
+					</p>            
+
+			</fieldset>
+			<p>
+			<input type="reset" />&nbsp;&nbsp;&nbsp;&nbsp;
+			<button type="submit" formaction="#">Submit Form</button>
+			</p>
+			</fieldset>
+		</form>
+	</main>
+	
+	<!--In footer section 
+	In footer section with copyright notice (with © symbol) <current year=""> and your name add the word contact&nbsp;linking to your BC email address-->
+	<footer class="box"> <!-- Footer -->
+		<p>&nbsp;&nbsp;&nbsp; &copy; Copyright 2023 Ester Sims <a href="mailto:emais1@broward.edu">Contact</a></p>
+	</footer> 
+</body> 
+</html> 
